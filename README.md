@@ -1,46 +1,105 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Jose Miguel García Vélez" width="720">
+<img src="assets/header.svg" alt="Jose Miguel García Vélez" width="100%">
 
-**Statistician · Data Science & Machine Learning**
+<br>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/josgarciave/"><img src="https://img.shields.io/badge/LINKEDIN-1f3a5f?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBmaWxsPSJ3aGl0ZSIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2BCg%3D%3D" alt="LinkedIn"></a>
-  <a href="https://aperture-systems-lab.github.io/"><img src="https://img.shields.io/badge/APERTURE-1f3a5f?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAMAAABg3Am1AAAAP1BMVEX%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAC5M6L8AAAAEHRSTlMA%2FE4vbrDRkQAAAAAAAAAA%2Fv7zBgAAARlJREFUeNrtVduyxCAIEyLw%2F398jrX1im2dndmn5anVBENUDOEX3wswNhksJLxHiUQa3%2Bo5BDERySstKZQzQx9qYU1oYSDiUEV0x4Bcyc9I%2F7rG2yHG2iG6qSOroThaNQ716adJXZTBGU5FPtoJ9Yut%2BMPac6N1qqvCr6UjNfJAgygucOtUiJ4wmUR1CRvzYzYUs9lBugrKJ1PjH4KzSCgZ83RErVuDw5CB0HkuHoM7ScOmRoehl4IhndCcJTPsUvB%2FwrmkRKQlg%2BuxEowb6zLyZqoaD8dsxZDguVHCqdxWePF6VbpF5uGVb%2B5p7RT8CE%2BmmJKhwz%2F3M6DB20avfFLj3MNX3RUAnz3qXdNHRqth50HZflF%2B8Un8AYoSBIObbgb%2BAAAAAElFTkSuQmCC" alt="Aperture"></a>
-</p>
+<a href="https://www.linkedin.com/in/josgarciave/">
+  <img src="https://img.shields.io/badge/LinkedIn-1F3A5F?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn">
+</a>
+<a href="https://aperture-systems-lab.github.io/">
+  <img src="https://img.shields.io/badge/Aperture-1F3A5F?style=flat-square" alt="Aperture">
+</a>
+<a href="mailto:josgarciave@gmail.com">
+  <img src="https://img.shields.io/badge/Email-C64B40?style=flat-square&logo=gmail&logoColor=white" alt="Email">
+</a>
 
 </div>
 
-<p align="center"><img src="assets/divider.svg" width="720" alt=""></p>
+## About
 
-## About me
+I'm a Statistics student at Universidad Nacional de Colombia
+and co-founder of Aperture, a student research group.
 
-I'm a statistics student at Universidad Nacional de Colombia, interested in data science and machine learning. I like using data to find patterns and build predictive models for real-world problems, and I'm open to opportunities across different fields. I co-found Aperture, a student research group at my university.
+My interests lie at the intersection of statistics,
+machine learning, and applied research. I enjoy using
+data to understand complex problems, develop predictive
+models, and support evidence-based decision-making.
 
-<p align="center"><img src="assets/divider.svg" width="720" alt=""></p>
+## Research Interests
 
-## Projects
+- Statistical Modeling and Inference
+- Machine Learning
+- Healthcare and Economic Analytics
+- Applied Data Science
 
-<a href="https://github.com/HacklabMLMedellin/Sanghelios"><img src="assets/project-sanghelios.svg" width="100%" alt="Sanghelios"></a>
+## Selected Projects
 
-System that predicts blood shortages at Hospital General de Medellín 14 days in advance using an XGBoost model, turning that signal into AI-designed donation campaigns deployed through a dashboard and 3D map.
+### [Sanghelios](https://github.com/HacklabMLMedellin/Sanghelios)
 
-<a href="https://github.com/josgarciave/Expected-Growth-of-the-Country-s-Companies-by-Sector"><img src="assets/project-expected-growth.svg" width="100%" alt="Expected Growth of the Country's Companies by Sector"></a>
+**Healthcare Analytics · Predictive Modeling**
 
-Predictive model and interactive dashboard estimating economic growth for Colombia's 10,000 largest companies. Built for the Datos al Ecosistema 2025 challenge.
+A predictive system designed to anticipate blood shortages
+at Hospital General de Medellín 14 days in advance using
+XGBoost, supporting data-driven blood donation campaigns
+through an interactive dashboard and a 3D map.
 
-<p align="center"><img src="assets/divider.svg" width="720" alt=""></p>
+`Python` `XGBoost` `Machine Learning` `Data Visualization`
 
-## Talks
+### [Expected Corporate Growth by Sector](https://github.com/josgarciave/Expected-Growth-of-the-Country-s-Companies-by-Sector)
 
-<a href="https://github.com/josgarciave/montecarlo-bomba-atomica-finanzas"><img src="assets/talk-montecarlo.svg" width="100%" alt="Monte Carlo, de la bomba atómica a las finanzas"></a>
+**Economic Analytics · Machine Learning**
 
-Charla sobre el método Monte Carlo, desde sus orígenes en el Proyecto Manhattan hasta su uso en riesgo financiero y pensiones. Incluye notebooks en Python que estiman el Valor en Riesgo (VaR) de un portafolio y simulan el ahorro pensional para calcular la probabilidad de alcanzar una meta de ahorro.
+A predictive model and interactive dashboard designed
+to estimate economic growth for Colombia's 10,000
+largest companies.
 
-<p align="center"><img src="assets/divider.svg" width="720" alt=""></p>
+Developed for the Datos al Ecosistema 2025 challenge.
 
-## Contact
+`Predictive Modeling` `Economic Analytics` `Data Visualization`
 
-[josgarciave@gmail.com](mailto:josgarciave@gmail.com)
+## Talks & Presentations
 
-Open to internships and research collaborations in Statistics, Data Science, and Applied ML.
+### [Monte Carlo: From the Atomic Bomb to Finance](https://github.com/josgarciave/montecarlo-bomba-atomica-finanzas)
+
+**Statistical Simulation · Financial Risk**
+
+A talk exploring the Monte Carlo method, from its origins
+in the Manhattan Project to its applications in financial
+risk and retirement planning.
+
+Includes Python notebooks for estimating portfolio
+Value at Risk (VaR) and simulating retirement savings.
+
+## Technical Skills
+
+**Programming & Data Analysis**
+
+![Python](https://img.shields.io/badge/Python-1F3A5F?style=flat-square&logo=python&logoColor=white)
+![R](https://img.shields.io/badge/R-1F3A5F?style=flat-square&logo=r&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-1F3A5F?style=flat-square&logo=postgresql&logoColor=white)
+
+**Machine Learning & Scientific Computing**
+
+![NumPy](https://img.shields.io/badge/NumPy-1F3A5F?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-1F3A5F?style=flat-square&logo=pandas&logoColor=white)
+![Scikit--learn](https://img.shields.io/badge/Scikit--learn-1F3A5F?style=flat-square&logo=scikitlearn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-1F3A5F?style=flat-square)
+
+**Research & Development Tools**
+
+![Git](https://img.shields.io/badge/Git-1F3A5F?style=flat-square&logo=git&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-1F3A5F?style=flat-square&logo=jupyter&logoColor=white)
+![Quarto](https://img.shields.io/badge/Quarto-1F3A5F?style=flat-square&logo=quarto&logoColor=white)
+![LaTeX](https://img.shields.io/badge/LaTeX-1F3A5F?style=flat-square&logo=latex&logoColor=white)
+
+---
+
+<div align="center">
+
+Open to internships and research collaborations in
+Statistics, Data Science, and Machine Learning.
+
+[Get in touch](mailto:josgarciave@gmail.com)
+
+</div>
