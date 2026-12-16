@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/josgarciave/"><img src="https://img.shields.io/badge/LinkedIn-C64B40?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBmaWxsPSJ3aGl0ZSIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2BCg%3D%3D" alt="LinkedIn"></a>
   <a href="https://aperture-systems-lab.github.io/"><img src="https://img.shields.io/badge/Aperture-1F3A5F?style=flat-square&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAMAAABg3Am1AAAAP1BMVEX%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAC5M6L8AAAAEHRSTlMA%2FE4vbrDRkQAAAAAAAAAA%2Fv7zBgAAARlJREFUeNrtVduyxCAIEyLw%2F398jrX1im2dndmn5anVBENUDOEX3wswNhksJLxHiUQa3%2Bo5BDERySstKZQzQx9qYU1oYSDiUEV0x4Bcyc9I%2F7rG2yHG2iG6qSOroThaNQ716adJXZTBGU5FPtoJ9Yut%2BMPac6N1qqvCr6UjNfJAgygucOtUiJ4wmUR1CRvzYzYUs9lBugrKJ1PjH4KzSCgZ83RErVuDw5CB0HkuHoM7ScOmRoehl4IhndCcJTPsUvB%2FwrmkRKQlg%2BuxEowb6zLyZqoaD8dsxZDguVHCqdxWePF6VbpF5uGVb%2B5p7RT8CE%2BmmJKhwz%2F3M6DB20avfFLj3MNX3RUAnz3qXdNHRqth50HZflF%2B8Un8AYoSBIObbgb%2BAAAAAElFTkSuQmCC" alt="Aperture"></a>
-  <a href="mailto:josgarciave@gmail.com"><img src="https://img.shields.io/badge/Email-C64B40?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://mail.google.com/mail/?view=cm&amp;to=josgarciave%40gmail.com"><img src="https://img.shields.io/badge/Email-C64B40?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 </div>
@@ -115,6 +115,6 @@ Value at Risk (VaR) and simulating retirement savings.
 Open to internships and research collaborations in
 Statistics, Data Science, and Machine Learning.
 
-[Get in touch](mailto:josgarciave@gmail.com)
+[josgarciave@gmail.com](https://mail.google.com/mail/?view=cm&to=josgarciave%40gmail.com)
 
 </div>
